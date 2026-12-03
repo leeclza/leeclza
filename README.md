@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋</h1>
 
 <p align="center">
-  <b>Kerjain aja dulu ☕</b>
+  <b>Kerjain aja dulu ☕</b
 </p>
 
 <p align="center">
